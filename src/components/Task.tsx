@@ -12,7 +12,7 @@ export default function Task({
   onPinTask,
 }: TaskProps) {
   return (
-    <div className={`list-item ${state}`} style={{ borderLeft: '4px solid red' }}>
+    <div className={`list-item ${state}`} style={{ borderLeft: '8px solid red' }}>
       <label htmlFor={`archiveTask-${id}`} aria-label={`archiveTask-${id}`} className="checkbox">
         <input
           type="checkbox"
